@@ -1,0 +1,22 @@
+name: lc-fit
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - setuptools<81
+  - numpy
+  - scipy
+  - matplotlib
+  - h5py
+  - requests
+  - batman-package=2.5.*
+  - emcee=3.1.*
+  - corner=2.3.*
+  - tqdm
+  - threadpoolctl
+  - ipykernel
+  - jupyterlab
+  - pip:
+      - exotic-ld==3.2.0
